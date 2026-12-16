@@ -3,24 +3,52 @@
     <channel>
         <title>Pecule</title>
         <item>
-            <title>Version 1.0.4</title>
-            <sparkle:version>5473</sparkle:version>
-            <sparkle:shortVersionString>1.0.4</sparkle:shortVersionString>
-            <pubDate>Wed, 18 Nov 2026 19:56:30 +0000</pubDate>
+            <title>Version 1.0.8</title>
+            <sparkle:version>5546</sparkle:version>
+            <sparkle:shortVersionString>1.0.8</sparkle:shortVersionString>
+            <pubDate>Wed, 16 Dec 2026 09:08:20 +0000</pubDate>
             <description><![CDATA[
 <h3>Ajouté</h3>
 <ul>
-<li><strong>Avis App Store</strong> (version App Store) : après au moins 7 jours d'utilisation étalés sur deux semaines, l'Accueil propose une fois par version la fenêtre de notation d'Apple.</li>
+<li><strong>Dossier d'import</strong> (Préférences › Import) : un relevé PDF, CSV, OFX ou QIF déposé dans le dossier choisi est proposé à l'import, dans une carte au-dessus de la fenêtre. Rien n'est importé sans accord ; les fichiers ne sont ni déplacés ni supprimés. « Plus tard » masque la carte jusqu'au prochain lancement.</li>
+<li><strong>Rapports en camembert et en barres</strong> : un clic sur le titre replie les graphiques et laisse toute la place à la liste des opérations ; choix mémorisé.</li>
+<li><strong>Filtre</strong> : l'éditeur de critères est traduit en allemand, en espagnol et en italien (il s'affichait en anglais).</li>
 </ul>
 <h3>Modifié</h3>
 <ul>
-<li><strong>Paramètres › Mode de paiement</strong> et <strong>Paramètres › Rubrique</strong> : tables au style du Relevé et des Chéquiers (lignes alternées, couleur de la rubrique, montants alignés) ; dans Mode de paiement, les colonnes Nom et Prénom ne sont plus inversées.</li>
+<li><strong>Camemberts</strong> : graphiques plus compacts, avec la légende à côté de l'anneau quand la largeur le permet.</li>
+<li><strong>Légendes des graphiques</strong> : la rubrique choisie ressort nettement, les autres s'estompent.</li>
+<li><strong>Menu Pecule</strong> : « Préférences » remplace « Paramètres », comme la fenêtre et le manuel.</li>
+<li><strong>Rapport comparatif</strong> : imprimé et exporté en PDF en entier (tous les mois et toutes les statistiques), sur plusieurs pages A4 paysage si besoin.</li>
+<li><strong>Rapport annuel</strong> : plus lisible une fois imprimé ou exporté (texte noir, couleurs plus franches, caractères plus grands, en-têtes de tableaux sur fond bleu) ; les tableaux occupent toute la largeur de la page. Les écarts d'une année à l'autre ne sont colorés qu'à partir de 5 %.</li>
+<li><strong>Manuels français et anglais</strong> : captures refaites ; dossier d'import, graphiques repliables et légendes décrits.</li>
+</ul>
+<h3>Corrigé</h3>
+<ul>
+<li><strong>Filtre</strong> : « Date de l'opération » filtrait sur la date de pointage. Une recherche sauvegardée avec ce critère avant cette version garde l'ancienne date : il faut la recréer.</li>
+<li><strong>Filtre</strong> : avec un critère sur le libellé, la rubrique, la catégorie ou le montant, les autres critères étaient ignorés ; ils sont maintenant tous pris en compte.</li>
+<li><strong>Filtre</strong> : le texte technique du critère n'est plus affiché ni imprimé.</li>
+<li><strong>Impression et export PDF</strong> des rapports et de la courbe de trésorerie : sur les macOS récents, les pages sortaient avec leur titre mais sans leur contenu.</li>
+<li><strong>Rapports en camembert</strong> : les soldes affichés à l'ouverture étaient souvent ceux du début de la période.</li>
+<li><strong>Rubriques par mois</strong> : un clic dans la légende filtre la rubrique sur toute la période, et non plus sur le seul mois sélectionné avant.</li>
+<li><strong>Rubriques (total période)</strong> : dans une fenêtre peu haute, le titre et le bas du tableau étaient cachés.</li>
+<li><strong>Courbe de trésorerie</strong> : le bord droit était coupé.</li>
+<li><strong>Raccourci ⌘,</strong> : il ouvre bien les Préférences.</li>
+<li><strong>Bases d'exemple</strong> (hors français) : couleurs par défaut des modes de paiement Prélèvement et Remise.</li>
+</ul>
+<h3>Aussi depuis la version d'essai 1.0.4</h3>
+<ul>
+<li><strong>Relevé bancaire</strong> : le nom du fichier PDF joint est affiché dans la fiche du relevé, dans l'en-tête du relevé sélectionné et dans le rapprochement. Les PDF joints auparavant s'affichent sous la forme « Relevé N° 12.pdf ».</li>
+<li><strong>Filtrer par période</strong> (rapports et courbe de trésorerie) : la durée, les mois et le curseur restent synchronisés ; une durée se termine au mois choisi, et ⇧-clic sélectionne plusieurs mois.</li>
+<li><strong>Camemberts</strong> : le filtre de période remonte juste sous les graphiques.</li>
+<li><strong>Import PDF LCL</strong> : les remboursements de la section « Paiements par carte » étaient ignorés, ce qui créait un écart avec le solde du relevé.</li>
+<li><strong>Fiche d'une opération</strong> : les détails du compte lié n'apparaissent qu'en cas de transfert, dans un bloc repliable.</li>
 </ul>
             ]]></description>
             <enclosure
-                url="https://github.com/pecule-app/pecule-app.github.io/releases/download/pecule-v1.0.4/Pecule.zip"
-                sparkle:edSignature="7l1FQHLrXaKtU1A5WARWmww4RDTmu5kWrvT9i6luG5EcuqPvFU+DMJeQZrnw8vkHxII7kuxYlJOCrqHKJceTBA=="
-                length="26426290"
+                url="https://github.com/pecule-app/pecule-app.github.io/releases/download/pecule-v1.0.8/Pecule.zip"
+                sparkle:edSignature="1KNDsNvFjk6A3lItyuoRmze4gUnfkc5/wVNs5P34pUhp7/g5+H8tXNeN7WFtmiHJZ47p59LOjL5BA6vY74Z2DQ=="
+                length="27669357"
                 type="application/octet-stream"/>
         </item>
     </channel>
